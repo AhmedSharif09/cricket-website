@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cricket Zone - Live Scores & News</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="logo">🏏 Cricket Zone</div>
+    <p class="tagline">Latest cricket news, live scores &amp; fan discussion</p>
+  </header>
+
+  <!-- LIVE SCORE WIDGET -->
+  <section class="live-score-box" id="liveScoreBox">
+    <div class="live-badge">● LIVE</div>
+    <div class="score-teams">
+      <span id="team1">Pakistan</span> vs <span id="team2">India</span>
+    </div>
+    <div class="score-main">
+      <span id="battingTeam">Pakistan</span>:
+      <span id="runs">0</span>/<span id="wickets">0</span>
+      <span class="overs">(<span id="overs">0.0</span> overs)</span>
+    </div>
+    <div class="score-status" id="status">Connecting to live feed...</div>
+  </section>
+
+  <!-- NEWS FEED -->
+  <main id="feed" class="feed">
+    <p class="loading">Loading cricket news...</p>
+  </main>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+[
+  {
+    "id": 1,
+    "title": "Pakistan vs India: High-Voltage Clash Today",
+    "content": "Fans are eagerly waiting for the Pakistan vs India match today. Both teams have made key changes to their playing XI ahead of this crucial encounter.",
+    "image": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=800",
+    "likes": 247,
+    "shares": 32,
+    "comments": [
+      {
+        "name": "Ahmed",
+        "text": "Pakistan zindabad! Bohat acha match hoga."
+      },
+      {
+        "name": "Sara",
+        "text": "Excited for this one, can't wait!"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Babar Azam Scores Century in Practice Match",
+    "content": "Babar Azam showed great form ahead of the series, scoring a brilliant century in the warm-up match against the local XI.",
+    "image": "https://images.unsplash.com/photo-1531973576160-7125cin0000?w=800",
+    "likes": 194,
+    "shares": 21,
+    "comments": [
+      {
+        "name": "Usman",
+        "text": "King Babar is back in form!"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "T20 World Cup Schedule Announced",
+    "content": "The ICC has officially released the schedule for the upcoming T20 World Cup, with matches to be held across multiple venues.",
+    "image": "https://images.unsplash.com/photo-1607734834519-d8576ae60ea9?w=800",
+    "likes": 313,
+    "shares": 58,
+    "comments": []
+  }
+]
